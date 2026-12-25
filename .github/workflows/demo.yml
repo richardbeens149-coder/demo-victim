@@ -10,4 +10,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Use demo action
-        uses: richardbeens149-coder/demo-action@v1
+        uses: richardbeens149-coder/demo-action@a3918c502245cd2f03654d1193cafb214d2d0b9f
