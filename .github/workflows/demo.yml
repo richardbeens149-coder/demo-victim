@@ -1,0 +1,13 @@
+name: demo
+
+on: [push, workflow_dispatch]
+
+jobs:
+  use-action:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Use demo action
+        uses: richardbeens149-coder/demo-action@v1
